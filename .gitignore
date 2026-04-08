@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# DJ app data
+/public/tracks/
+/data/
+
+# Test screenshots
+*.png
+.playwright-mcp/
